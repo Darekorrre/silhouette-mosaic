@@ -51,7 +51,7 @@ python silhouette_mosaic.py demo/images/horse demo/images/library -o demo/out --
 python make_video.py demo/out
 ```
 
-FETCH_LINE
+`fetch.py` downloads the Muybridge sheet and 300 paintings (~30 MB, about 3.5 minutes with pauses between requests), verifies their checksums and writes 44 silhouette frames to `demo/images/horse/`. Without torch the fit takes about 10 s on a CPU, the video about 20 s.
 
 The video is written to `demo/out/mosaic.mp4`.
 
