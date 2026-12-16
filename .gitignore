@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# downloaded demo material and outputs (only demo/samples/ is committed)
+demo/audio/
+demo/images/
+demo/video/
+demo/out/
+*.npz
+*.wav
+*.mp3
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.webm
+!demo/samples/**
+# local review pages
+_kouho/

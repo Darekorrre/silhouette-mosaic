@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silhouette-mosaic"
+version = "0.1.0"
+description = "Rebuild a black-and-white silhouette video by adding and subtracting ordinary pictures"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["numpy>=1.24", "pillow>=10", "scipy>=1.10"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.1"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools]
+py-modules = ["silhouette_mosaic", "make_video"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["_kouho"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

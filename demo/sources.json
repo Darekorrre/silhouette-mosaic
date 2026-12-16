@@ -1,0 +1,3085 @@
+{
+ "note": "Target: Muybridge's 1878 sheet (public domain, Wikimedia Commons); panels 1-11 are the gallop, panel 12 (standing) is left out. Library: paintings from The Met Open Access (CC0), none by Muybridge. Downloaded by demo/fetch.py; not stored in this repository.",
+ "target": {
+  "file": "The Horse in Motion.jpg",
+  "title": "The Horse in Motion",
+  "artist": "Eadweard Muybridge",
+  "date": "1878",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/The_Horse_in_Motion.jpg",
+  "sha1": "d7b65881708c1740e8bb6cf11bc6f2f72cd6d862",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion.jpg",
+  "panels": [
+   [
+    29,
+    34,
+    381,
+    257
+   ],
+   [
+    404,
+    34,
+    754,
+    257
+   ],
+   [
+    776,
+    34,
+    1128,
+    257
+   ],
+   [
+    1149,
+    34,
+    1503,
+    257
+   ],
+   [
+    29,
+    276,
+    381,
+    500
+   ],
+   [
+    404,
+    276,
+    754,
+    500
+   ],
+   [
+    776,
+    276,
+    1128,
+    500
+   ],
+   [
+    1149,
+    276,
+    1503,
+    500
+   ],
+   [
+    29,
+    520,
+    381,
+    744
+   ],
+   [
+    404,
+    520,
+    754,
+    744
+   ],
+   [
+    776,
+    520,
+    1128,
+    744
+   ]
+  ],
+  "frame_scale": 1.05,
+  "loops": 4
+ },
+ "library": [
+  {
+   "file": "000.jpg",
+   "title": "Still Life",
+   "artist": "Georg Flegel",
+   "date": "probably ca. 1625–30",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25893-001.jpg",
+   "sha1": "9a72903bf64dbac489272b312d6683d615487e46",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436305"
+  },
+  {
+   "file": "001.jpg",
+   "title": "Summer Flowers",
+   "artist": "Henri Fantin-Latour",
+   "date": "1880",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT4204.jpg",
+   "sha1": "15a6bd05a3dacc76e37aa89c9fc28efff496cc2a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438031"
+  },
+  {
+   "file": "002.jpg",
+   "title": "The Sea",
+   "artist": "Gustave Courbet",
+   "date": "1865 or later",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24650-001.jpg",
+   "sha1": "da11476505bab4c3cb33d40a89f1e5b918469a43",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436021"
+  },
+  {
+   "file": "003.jpg",
+   "title": "A City on a Rock",
+   "artist": "Goya",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17460-001.jpg",
+   "sha1": "f94011b70c02644a2bd026394eee2a263afff579",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436553"
+  },
+  {
+   "file": "004.jpg",
+   "title": "A Woman Reading",
+   "artist": "Camille Corot",
+   "date": "1869 and 1870",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-16589-001.jpg",
+   "sha1": "99cfa60311825c18a354295ecd131422f1428c3d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435991"
+  },
+  {
+   "file": "005.jpg",
+   "title": "Italian Garden",
+   "artist": "Friedrich August von Kaulbach",
+   "date": "1894",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep16.148.3.bw.R.jpg",
+   "sha1": "629f470594c13dc9b2f0bd3117027ea3a47bae2d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436814"
+  },
+  {
+   "file": "006.jpg",
+   "title": "Saint Michael; The Mass of Saint Gregory; Saint Jerome",
+   "artist": "Master of the Saint Catherine Legend",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP264733.jpg",
+   "sha1": "917dff4031858d2566dba5767283d9cff9043d8a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437491"
+  },
+  {
+   "file": "007.jpg",
+   "title": "Landscape",
+   "artist": "Carl Rottmann",
+   "date": "ca. 1835–45",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP136056.jpg",
+   "sha1": "d42ca7cb548b8d79d91c17a7e1a725e903bc39ca",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438849"
+  },
+  {
+   "file": "008.jpg",
+   "title": "Self-Portrait",
+   "artist": "George Chinnery",
+   "date": "1825–28",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP213130.jpg",
+   "sha1": "fb7573a5dda0df62ad224ce705e709e2f728c5f3",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435895"
+  },
+  {
+   "file": "009.jpg",
+   "title": "Still Life",
+   "artist": "Paul Gauguin",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1501.jpg",
+   "sha1": "4dad501b0695b02306098b82f62d9c3b63aa6d47",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436450"
+  },
+  {
+   "file": "010.jpg",
+   "title": "Spring Flowers",
+   "artist": "Gustave Courbet",
+   "date": "ca. 1855–60",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep29.100.121.bw.R.jpg",
+   "sha1": "b9453c7caae4f900b09d41f35e6638f2e181aa47",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436026"
+  },
+  {
+   "file": "011.jpg",
+   "title": "Calm Sea",
+   "artist": "Simon de Vlieger",
+   "date": "after 1640",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP147592.jpg",
+   "sha1": "ea487758333266409e65bff947aa7b1903aca75d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437914"
+  },
+  {
+   "file": "012.jpg",
+   "title": "A Woman Ironing",
+   "artist": "Edgar Degas",
+   "date": "1873",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1910.jpg",
+   "sha1": "7537365b229882778ad9a6ec2b90f99a83c9421b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436174"
+  },
+  {
+   "file": "013.jpg",
+   "title": "Garden Scene",
+   "artist": "Jean-François Millet",
+   "date": "1854",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22841-001.jpg",
+   "sha1": "aaa072c55b7a39c2baa933c771df2438bef0c7f2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437096"
+  },
+  {
+   "file": "014.jpg",
+   "title": "Saint Paul with a Donor; Christ Appearing to His Mother",
+   "artist": "Master of the Saint Ursula Legend",
+   "date": "ca. 1485",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT262309.jpg",
+   "sha1": "46e62e552367ef819093b8b477b83db6ff7fd515",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437032"
+  },
+  {
+   "file": "015.jpg",
+   "title": "Self-Portrait",
+   "artist": "Anton Raphael Mengs",
+   "date": "1776",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP240926.jpg",
+   "sha1": "9c6f25a4dd367518c30dbf83c18e7609da205097",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/441115"
+  },
+  {
+   "file": "016.jpg",
+   "title": "Vanitas Still Life",
+   "artist": "Jacques de Gheyn II",
+   "date": "1603",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143209.jpg",
+   "sha1": "34eaae027defb56baeabb2a2b253c1e76deff790",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436485"
+  },
+  {
+   "file": "017.jpg",
+   "title": "Basket of Flowers",
+   "artist": "Eugène Delacroix",
+   "date": "1848–49",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14347-001.jpg",
+   "sha1": "c5e952fab823fff1ad55a947703e60b5da4685fd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436175"
+  },
+  {
+   "file": "018.jpg",
+   "title": "The Calm Sea",
+   "artist": "Gustave Courbet",
+   "date": "1869",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1973.jpg",
+   "sha1": "e06218fa792db2c6cede3c58e34688f41c0069b0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436005"
+  },
+  {
+   "file": "019.jpg",
+   "title": "Landscape on a River",
+   "artist": "Charles-François Daubigny",
+   "date": "1863",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19584-001.jpg",
+   "sha1": "e5541b1fe4c2af936cd7771bce656ef5537caa52",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436081"
+  },
+  {
+   "file": "020.jpg",
+   "title": "Young Woman Knitting",
+   "artist": "Berthe Morisot",
+   "date": "ca. 1883",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1928.jpg",
+   "sha1": "19a5f1b6c1de3cc8f52dcefe26f39786383459b5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437159"
+  },
+  {
+   "file": "021.jpg",
+   "title": "A Spanish Garden",
+   "artist": "Martín Rico y Ortega",
+   "date": "1871",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP267027.jpg",
+   "sha1": "33cc395234f6b80c6471f457a90a9706783e5377",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437462"
+  },
+  {
+   "file": "022.jpg",
+   "title": "The Life and Miracles of Saint Godelieve",
+   "artist": "Master of the Saint Godelieve Legend",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT224782.jpg",
+   "sha1": "4b2a624d0b2afe70ea28b7e6747b7d09a09e759e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437029"
+  },
+  {
+   "file": "023.jpg",
+   "title": "Self-Portrait",
+   "artist": "George Romney",
+   "date": "1795",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP162144.jpg",
+   "sha1": "591949c3a7bb5dc4ba6755a3c910f11e58e5fd9c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437504"
+  },
+  {
+   "file": "024.jpg",
+   "title": "Still Life with Peaches",
+   "artist": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1140.jpg",
+   "sha1": "46b861ef23ab6fbe5abaecc895744eae1bdfb881",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437429"
+  },
+  {
+   "file": "025.jpg",
+   "title": "Fruit and Flowers",
+   "artist": "Orsola Maddalena Caccia",
+   "date": "ca. 1630",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19715-001.jpg",
+   "sha1": "c3f178f2e2fef4b234e884fa13fee37e5264e656",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/816523"
+  },
+  {
+   "file": "026.jpg",
+   "title": "Saint Roch",
+   "artist": "Francesco Francia",
+   "date": "1502",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24672-001.jpg",
+   "sha1": "b80d41f52242f3ae2e7b4be0e5da485874e76215",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436332"
+  },
+  {
+   "file": "027.jpg",
+   "title": "Self-Portrait",
+   "artist": "Eugène Carrière",
+   "date": "ca. 1893",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14201-015.jpg",
+   "sha1": "c1137e03289ab0732c3082a3eb610fb9e77ec8fc",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435856"
+  },
+  {
+   "file": "028.jpg",
+   "title": "Still Life with Ham",
+   "artist": "Philippe Rousseau",
+   "date": "1870s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2130.jpg",
+   "sha1": "b10b64cdcc316e8f77255d0cf9726df0381dc1cb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437513"
+  },
+  {
+   "file": "029.jpg",
+   "title": "Bacchante by the Sea",
+   "artist": "Camille Corot",
+   "date": "1865",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-16590-001.jpg",
+   "sha1": "3e836bf954e725c2cae531361b9c10d10aa5ad48",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435963"
+  },
+  {
+   "file": "030.jpg",
+   "title": "Saint Rosalie Interceding for the Plague-stricken of Palermo",
+   "artist": "Anthony van Dyck",
+   "date": "1624",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18296-037.jpg",
+   "sha1": "ddca7d8892d129c9833fbe6cef84ecfd2aa637ac",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436257"
+  },
+  {
+   "file": "031.jpg",
+   "title": "Old Woman Praying",
+   "artist": "Matthias Stom",
+   "date": "late 1630s or early 1640s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146510.jpg",
+   "sha1": "661885d3ab5cd25c45f806ebd6a5b11e5f1782ab",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437757"
+  },
+  {
+   "file": "032.jpg",
+   "title": "The Public Garden at Pontoise",
+   "artist": "Camille Pissarro",
+   "date": "1874",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1868.jpg",
+   "sha1": "8788b4a8eeeb4d246c6bcb0a8044e3704a6724d4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437301"
+  },
+  {
+   "file": "033.jpg",
+   "title": "Saint George",
+   "artist": "Carlo Crivelli",
+   "date": "1472",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1453.jpg",
+   "sha1": "bc78d3b84a19cc881d59b340ae14ae8292cc4bf5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438691"
+  },
+  {
+   "file": "034.jpg",
+   "title": "Self-Portrait",
+   "artist": "Anthony van Dyck",
+   "date": "ca. 1620–21",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23705-001.jpg",
+   "sha1": "68e7de30809eec6fddfecded23b04958768d952e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436258"
+  },
+  {
+   "file": "035.jpg",
+   "title": "Still Life with Pansies",
+   "artist": "Henri Fantin-Latour",
+   "date": "1874",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1576.jpg",
+   "sha1": "70c545ca0da1e1e0f59b5bd370209a24c0846e08",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436294"
+  },
+  {
+   "file": "036.jpg",
+   "title": "A Vase of Flowers",
+   "artist": "Margareta Haverman",
+   "date": "1716",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-15788-001.jpg",
+   "sha1": "fed3167851de056679251899f7a0fb00ba806c52",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436634"
+  },
+  {
+   "file": "037.jpg",
+   "title": "Wide River Landscape",
+   "artist": "Philips Koninck",
+   "date": "ca. 1648–49",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146493.jpg",
+   "sha1": "404e002f10b8aa2ac2064b2d639e15027fa2b633",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436832"
+  },
+  {
+   "file": "038.jpg",
+   "title": "Ship by Moonlight",
+   "artist": "Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23290-001.jpg",
+   "sha1": "1dbd78cab834035b9952545d8483b31b6b6809b6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437979"
+  },
+  {
+   "file": "039.jpg",
+   "title": "Woman at a Balcony",
+   "artist": "Jean-Léon Gérôme",
+   "date": "1887–88",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP354143.jpg",
+   "sha1": "3dad20be34574543c88ea3840a7e3e1d7d6dd466",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/685040"
+  },
+  {
+   "file": "040.jpg",
+   "title": "Nini in the Garden (Nini Lopez)",
+   "artist": "Auguste Renoir",
+   "date": "1876",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1874.jpg",
+   "sha1": "c90d0574b23b49eea0a11a8e5a0e52b4ab361b81",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438010"
+  },
+  {
+   "file": "041.jpg",
+   "title": "Saint Clare",
+   "artist": "Lippo Memmi (Filippo di Memmo)",
+   "date": "ca. 1330",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24731-001.jpg",
+   "sha1": "519f98214119a7b503d32c4de220bf67dae58822",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437064"
+  },
+  {
+   "file": "042.jpg",
+   "title": "Self-Portrait",
+   "artist": "Henri Fantin-Latour",
+   "date": "ca. 1858",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1979.jpg",
+   "sha1": "b3e04bf048488776838d9b397cbd64eb3c3b6399",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436297"
+  },
+  {
+   "file": "043.jpg",
+   "title": "Vanitas Still Life",
+   "artist": "Edwaert Collier",
+   "date": "1662",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146494.jpg",
+   "sha1": "1a01476c80c59911170246d3e3e193f07dc064d0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435918"
+  },
+  {
+   "file": "044.jpg",
+   "title": "Etruscan Vase with Flowers",
+   "artist": "Odilon Redon",
+   "date": "1900–1910",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT323419.jpg",
+   "sha1": "c02dc9f608a8a9a30c1d9da21df3a0dd800458cf",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437381"
+  },
+  {
+   "file": "045.jpg",
+   "title": "Mother and Child by the Sea",
+   "artist": "Johan Christian Dahl",
+   "date": "1830",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-34304-001.jpg",
+   "sha1": "6e65c2857193308d928c773b508b8aa12370bccd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438954"
+  },
+  {
+   "file": "046.jpg",
+   "title": "A River Landscape",
+   "artist": "Théodore Rousseau",
+   "date": "ca. 1845–50",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP274261.jpg",
+   "sha1": "9474c2e5d804d99d99744b5b1d0da806c5d8a61f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437519"
+  },
+  {
+   "file": "047.jpg",
+   "title": "Virgin and Child",
+   "artist": "Bartolomé Estebán Murillo",
+   "date": "1670s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-010.jpg",
+   "sha1": "6ec27a47576898b5527a71dd93182f0e3d0fce2c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437175"
+  },
+  {
+   "file": "048.jpg",
+   "title": "Young Woman Praying",
+   "artist": "Jean-Jacques Henner",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23287-001.jpg",
+   "sha1": "75ef5ea08e960adb603f96b9d5d9ac320a1925da",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436645"
+  },
+  {
+   "file": "049.jpg",
+   "title": "The Agony in the Garden",
+   "artist": "Nicolas Poussin",
+   "date": "1626–27",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23235-001.jpg",
+   "sha1": "47a2453b743b2e1bf84957a7c8a6ac6b131cb841",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/442488"
+  },
+  {
+   "file": "050.jpg",
+   "title": "Saint Sebastian",
+   "artist": "Francesco Botticini (Francesco di Giovanni)",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep48.78.bw.R.jpg",
+   "sha1": "3696b679339844c640923b9cece81fc95dcf7279",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435734"
+  },
+  {
+   "file": "051.jpg",
+   "title": "Still Life with Cheese",
+   "artist": "Antoine Vollon",
+   "date": "probably late 1870s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1989.jpg",
+   "sha1": "9fc9de3848b0617845f6b146007f6c0f2ecf7543",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437916"
+  },
+  {
+   "file": "052.jpg",
+   "title": "A Vase with Flowers",
+   "artist": "Jacob Vosmaer",
+   "date": "probably 1613",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145940.jpg",
+   "sha1": "520068418a128d17b5cbc830cfc1575c1072eaff",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437920"
+  },
+  {
+   "file": "053.jpg",
+   "title": "River and Rocks",
+   "artist": "Gustave Courbet",
+   "date": "1873–77",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP302935.jpg",
+   "sha1": "ff00e74a0c8c41f051cebbd9d3ab4d85d3baccd6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436020"
+  },
+  {
+   "file": "054.jpg",
+   "title": "An Evening School",
+   "artist": "Gerrit Dou",
+   "date": "ca. 1655–57",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP101529.jpg",
+   "sha1": "1aff37b11b8c305b70b883291dcc6559912833e7",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436209"
+  },
+  {
+   "file": "055.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "British Painter",
+   "date": "ca. 1600",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP167132.jpg",
+   "sha1": "3543df9d02aa9149ed780a66d61a1607430bede1",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435779"
+  },
+  {
+   "file": "056.jpg",
+   "title": "George Sand's Garden at Nohant",
+   "artist": "Eugène Delacroix",
+   "date": "ca. 1842–43",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14092-001.jpg",
+   "sha1": "e283b3da7151dc8b99178aa06abfd51a91b4764c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436177"
+  },
+  {
+   "file": "057.jpg",
+   "title": "Saint Jerome",
+   "artist": "Antonio Vivarini",
+   "date": "1440s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/EP322.jpg",
+   "sha1": "619a2e0987c391b7886d6669607f4ebb6e6a72c4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437910"
+  },
+  {
+   "file": "058.jpg",
+   "title": "Fantastic Landscape",
+   "artist": "Francesco Guardi",
+   "date": "ca. 1765",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT4562.jpg",
+   "sha1": "7a8aa7eb4329306feb7f55abfcf359197f21a170",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436594"
+  },
+  {
+   "file": "059.jpg",
+   "title": "Portrait of a Man (Self-Portrait?)",
+   "artist": "Willem Drost",
+   "date": "1653 or 1655",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146487.jpg",
+   "sha1": "1889fb7c424a8f5b85417d73d65cfe7116deeb90",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436211"
+  },
+  {
+   "file": "060.jpg",
+   "title": "Still Life with Silver",
+   "artist": "Alexandre François Desportes",
+   "date": "1720s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP283310.jpg",
+   "sha1": "f2a05e7890912d6ecd5b5dbc092dae1948f96ac9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436186"
+  },
+  {
+   "file": "061.jpg",
+   "title": "A Bouquet of Flowers",
+   "artist": "Clara Peeters",
+   "date": "ca. 1612",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19451-001.jpg",
+   "sha1": "a649ebfa8ab000624fa79577a9ccc3596dc9e328",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/827660"
+  },
+  {
+   "file": "062.jpg",
+   "title": "Wheat Fields",
+   "artist": "Jacob van Ruisdael",
+   "date": "ca. 1670",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145911.jpg",
+   "sha1": "3e5f729132ef2c3d0413fe338d34b84c7a7472e3",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437549"
+  },
+  {
+   "file": "063.jpg",
+   "title": "A River Landscape with Storks",
+   "artist": "Charles-François Daubigny",
+   "date": "1864",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19020-001.jpg",
+   "sha1": "b50d037ae543f198f8fb05fbbedbf9005e646e8d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436083"
+  },
+  {
+   "file": "064.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Adriaen Hanneman",
+   "date": "ca. 1653",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146498.jpg",
+   "sha1": "8ac15b415c333233e4be0ebf4d783af83f7c52f5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436630"
+  },
+  {
+   "file": "065.jpg",
+   "title": "The Agony in the Garden",
+   "artist": "Raphael (Raffaello Sanzio or Santi)",
+   "date": "ca. 1504",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP136373.jpg",
+   "sha1": "ae9de30ff446b2134834ae34985abc8ae81b16fa",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437371"
+  },
+  {
+   "file": "066.jpg",
+   "title": "Saint Dominic",
+   "artist": "Carlo Crivelli",
+   "date": "1472",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT354152.jpg",
+   "sha1": "b21d4b3b974724eb3ed001b29b00925b1a9dfdde",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436054"
+  },
+  {
+   "file": "067.jpg",
+   "title": "Fantastic Landscape",
+   "artist": "Francesco Guardi",
+   "date": "ca. 1765",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT9351.jpg",
+   "sha1": "743bf0d2142cd053e4bb0980eb5a6d9c886b6680",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436595"
+  },
+  {
+   "file": "068.jpg",
+   "title": "Portrait of a Man, Possibly a Self-Portrait",
+   "artist": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "ca. 1635",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP221248.jpg",
+   "sha1": "6014c7c5288312aa8bc7913d54b329d14ad04198",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437874"
+  },
+  {
+   "file": "069.jpg",
+   "title": "Still Life with Strawberries",
+   "artist": "Italian Painter",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23426-001.jpg",
+   "sha1": "06cad7ce683b9b3e0ae0002acfd070cd4d2d90cf",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436345"
+  },
+  {
+   "file": "070.jpg",
+   "title": "A Basket of Flowers",
+   "artist": "Jan Brueghel the Younger",
+   "date": "probably 1620s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2134.jpg",
+   "sha1": "ff1faa9d236f07b1263150347ff5aac11a015ae9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435814"
+  },
+  {
+   "file": "071.jpg",
+   "title": "Bacchante in a Landscape",
+   "artist": "Camille Corot",
+   "date": "1865–70",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep29.100.598.R.jpg",
+   "sha1": "11a7d8b8822cd7a2d441234bd04805a81fcb6dd8",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435965"
+  },
+  {
+   "file": "072.jpg",
+   "title": "Fishing Boats on a River",
+   "artist": "Salomon van Ruysdael",
+   "date": "early 1660s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP120419.jpg",
+   "sha1": "c5de991d53c3dcb268a3257af2ae020abf791802",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438380"
+  },
+  {
+   "file": "073.jpg",
+   "title": "The Cascade",
+   "artist": "Jean Honoré Fragonard",
+   "date": "ca. 1775",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-1015-001.jpg",
+   "sha1": "0107a74328fdd14218dc356b81b152d20cd5708f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436319"
+  },
+  {
+   "file": "074.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Quinten Massys",
+   "date": "ca. 1520",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1461.jpg",
+   "sha1": "2a08bb06e5e03edceb74e5d0ceebbc87dba7f7b6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436986"
+  },
+  {
+   "file": "075.jpg",
+   "title": "Woman in the Garden of Monsieur Forest",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "1889–91",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124056.jpg",
+   "sha1": "690c668b67b41a5420ba9e940adb211941ae9080",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437838"
+  },
+  {
+   "file": "076.jpg",
+   "title": "Saint Benedict",
+   "artist": "Segna di Buonaventura",
+   "date": "1320s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP333091.jpg",
+   "sha1": "7cddb989737eed86344c25dfbe051660e636cfe1",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/442750"
+  },
+  {
+   "file": "077.jpg",
+   "title": "Self-Portrait",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1660",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-16323-001.jpg",
+   "sha1": "2ec71c31c64cd3c01af19e10fed1a561fb53bf7b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437397"
+  },
+  {
+   "file": "078.jpg",
+   "title": "Still Life with Lobster and Fruit",
+   "artist": "Abraham van Beyeren",
+   "date": "probably early 1650s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143207.jpg",
+   "sha1": "c6a61fd9e4acf39eefc9486ef134ae572c7beebd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435663"
+  },
+  {
+   "file": "079.jpg",
+   "title": "Vase of Flowers (Pink Background)",
+   "artist": "Odilon Redon",
+   "date": "ca. 1906",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2159.jpg",
+   "sha1": "45fc81f2b9f281c9338ab0a34863035bc5b959f8",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437382"
+  },
+  {
+   "file": "080.jpg",
+   "title": "Neptune and the Winds",
+   "artist": "Giovanni Battista Tiepolo",
+   "date": "1760s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17536-001.jpg",
+   "sha1": "087eef7d563e63550c6481beea8f357096435ae6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437802"
+  },
+  {
+   "file": "081.jpg",
+   "title": "A River in a Meadow",
+   "artist": "Théodore Rousseau",
+   "date": "ca. 1840",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-15888-001.jpg",
+   "sha1": "80efd3b51b1c53f31e9eb91f28f446d6f0b92ce9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437518"
+  },
+  {
+   "file": "082.jpg",
+   "title": "Peasants Dancing and Feasting",
+   "artist": "David Teniers the Younger",
+   "date": "ca. 1660",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP120379.jpg",
+   "sha1": "68e36886ba02b0b6ef4e133e3254401dbed031cb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437779"
+  },
+  {
+   "file": "083.jpg",
+   "title": "Woman with a Pink",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "date": "early 1660s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145910.jpg",
+   "sha1": "976ad37dee3cb830c5870a1c07e5ee82d61e19e7",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437402"
+  },
+  {
+   "file": "084.jpg",
+   "title": "Chrysanthemums in the Garden at Petit-Gennevilliers",
+   "artist": "Gustave Caillebotte",
+   "date": "1893",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP341200.jpg",
+   "sha1": "069b93be8842450ae7e61e53c60b03c18f6860c4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/671456"
+  },
+  {
+   "file": "085.jpg",
+   "title": "Saint Francis",
+   "artist": "Federico Barocci",
+   "date": "ca. 1600–1604",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP104367.jpg",
+   "sha1": "fa73beeda172e839f8a0042af661f064f1b1ec3b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438688"
+  },
+  {
+   "file": "086.jpg",
+   "title": "Fantastic Landscape",
+   "artist": "Francesco Guardi",
+   "date": "ca. 1765",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18296-023.jpg",
+   "sha1": "19c74408ce43112171518274918598832a6dcd29",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436593"
+  },
+  {
+   "file": "087.jpg",
+   "title": "Flowers in a Blue Vase",
+   "artist": "Adolphe Monticelli",
+   "date": "1879–1883",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2791.jpg",
+   "sha1": "8672b645fd9991e9508abc1cbce6c43e80c21130",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437148"
+  },
+  {
+   "file": "088.jpg",
+   "title": "Red Sunset",
+   "artist": "Arkhyp Kuindzhi (Arkhip Ivanovich Kuindzhi)",
+   "date": "1905–8",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2557.jpg",
+   "sha1": "bf75df7537fceb5a452b02689750d529926a22f6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436833"
+  },
+  {
+   "file": "089.jpg",
+   "title": "Castle by a River",
+   "artist": "Jan van Goyen",
+   "date": "1647",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145936.jpg",
+   "sha1": "1cda7f8187f9df9cd8464642bcfca412bb9d1d6e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436559"
+  },
+  {
+   "file": "090.jpg",
+   "title": "Entrance to a Village",
+   "artist": "Meyndert Hobbema",
+   "date": "ca. 1665",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146444.jpg",
+   "sha1": "368582f7c44f2979bfdf495e293c452d31a771ef",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436652"
+  },
+  {
+   "file": "091.jpg",
+   "title": "Young Woman with Ibis",
+   "artist": "Edgar Degas",
+   "date": "1857–58; reworked 1860–62",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP212152.jpg",
+   "sha1": "c662af45aefa25174e61eb4b02b571ef32b0e4b9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438156"
+  },
+  {
+   "file": "092.jpg",
+   "title": "Saint Benedict",
+   "artist": "Francisco de Zurbarán",
+   "date": "ca. 1640–45",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25223-001.jpg",
+   "sha1": "263701fbba37f90c8d1fc665a1e669ce02688ec3",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437970"
+  },
+  {
+   "file": "093.jpg",
+   "title": "Imaginary Landscape",
+   "artist": "Gaspard Dughet",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP225500.jpg",
+   "sha1": "ce063b879575c9fb8a16db3a9a960dd48bb886d4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436229"
+  },
+  {
+   "file": "094.jpg",
+   "title": "Still Life of Fruit and Nuts",
+   "artist": "Giuseppe Ruoppolo",
+   "date": "ca. 1660–69",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19777-001.jpg",
+   "sha1": "4aff4d4596a1c82c47a65f01ea4067f8c05845a5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/816520"
+  },
+  {
+   "file": "095.jpg",
+   "title": "Flowers in a Stone Vase",
+   "artist": "Peter Faes",
+   "date": "1786",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep48.187.738.bw.R.jpg",
+   "sha1": "82376e9b6f04b0f20a82b7513c9a870a5f5c3513",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436291"
+  },
+  {
+   "file": "096.jpg",
+   "title": "Marine: The Waterspout",
+   "artist": "Gustave Courbet",
+   "date": "1870",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1965.jpg",
+   "sha1": "8ddac282d71b184aa0b7ff4b60530d223913c2ba",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436006"
+  },
+  {
+   "file": "097.jpg",
+   "title": "Village by a River",
+   "artist": "Eugène Boudin",
+   "date": "probably 1867",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23422-001.jpg",
+   "sha1": "51d38418c4b548bb4c5400666298426675240629",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435751"
+  },
+  {
+   "file": "098.jpg",
+   "title": "View of Toledo",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "date": "ca. 1599–1600",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP349564.jpg",
+   "sha1": "7efd0216af57cae01a5695bfda775eff61140f08",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436575"
+  },
+  {
+   "file": "099.jpg",
+   "title": "Woman Playing a Guitar",
+   "artist": "Simon Vouet",
+   "date": "ca. 1618",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-12928-001.jpg",
+   "sha1": "1ca69313d891b2c939f10a93cfd09fd7fc2a948d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/747607"
+  },
+  {
+   "file": "100.jpg",
+   "title": "Mrs. John Garden (Ann Garden, 1769–1842) and Her Children, John (1796–1854) and Ann Margaret (born 1793)",
+   "artist": "John Hoppner",
+   "date": "1796 or 1797",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP164786.jpg",
+   "sha1": "45094da3f8fc76dab98927baa713f7f4abfd888a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436685"
+  },
+  {
+   "file": "101.jpg",
+   "title": "Saint John the Baptist; Saint Lucy",
+   "artist": "Perugino (Pietro di Cristoforo Vannucci)",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18296-029.jpg",
+   "sha1": "37de1d49370a64a60ef63a1361633d84071b778c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437273"
+  },
+  {
+   "file": "102.jpg",
+   "title": "Tahitian Landscape",
+   "artist": "Paul Gauguin",
+   "date": "1892",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-043.jpg",
+   "sha1": "2b0534c3761b30362e08ff9446f542a146ff58e9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436451"
+  },
+  {
+   "file": "103.jpg",
+   "title": "Self-Portrait",
+   "artist": "George Henry Harlow",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP170288.jpg",
+   "sha1": "aafe037fb1cfc4a1ad5ef8f358c8d155394304a2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436631"
+  },
+  {
+   "file": "104.jpg",
+   "title": "Still Life with Flowers and Fruit",
+   "artist": "Henri Fantin-Latour",
+   "date": "1866",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1980.jpg",
+   "sha1": "6cf6bb40f711a353fa564bae33444379cff2e31f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436293"
+  },
+  {
+   "file": "105.jpg",
+   "title": "Flowers by a Stone Vase",
+   "artist": "Peter Faes",
+   "date": "1786",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep48.187.737.R.jpg",
+   "sha1": "ace7d5486ea7ac0bb145f82415cbaae4bad909f8",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436290"
+  },
+  {
+   "file": "106.jpg",
+   "title": "An Evening beside Lake Arresø",
+   "artist": "Johan Thomas Lundbye",
+   "date": "ca. 1837",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169473.jpg",
+   "sha1": "ee1351673e403fbdfc9d704fd78c98a912616e88",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438951"
+  },
+  {
+   "file": "107.jpg",
+   "title": "River with a Distant Tower",
+   "artist": "Camille Corot",
+   "date": "1865",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-055.jpg",
+   "sha1": "48b2f5802a3233762a454543db01b5f9d6e3ef91",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435983"
+  },
+  {
+   "file": "108.jpg",
+   "title": "Portrait of a Man in a Fur-Trimmed Coat",
+   "artist": "Italian (Lombard) Painter",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18513-001.jpg",
+   "sha1": "0deedec64f259fb0639f4c8304eb58dd9cc796ea",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436741"
+  },
+  {
+   "file": "109.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Italian (Florentine) Painter (possibly Jacopo Zucchi, Florence 1541–1590 Rome)",
+   "date": "mid-16th century",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP104987.jpg",
+   "sha1": "57621fb35448d231ea6d1e20eb53c2a7887be012",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436739"
+  },
+  {
+   "file": "110.jpg",
+   "title": "Saint Andrew",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "date": "ca. 1610",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20335-001.jpg",
+   "sha1": "c4946af65bb5271c90968317207b5b5b37a81b15",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436577"
+  },
+  {
+   "file": "111.jpg",
+   "title": "Wooded Upland Landscape",
+   "artist": "Thomas Gainsborough",
+   "date": "probably 1783",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP123922.jpg",
+   "sha1": "319b21bd1acb91c40bf0842113c3bb95735cf722",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436441"
+  },
+  {
+   "file": "112.jpg",
+   "title": "Self-Portrait",
+   "artist": "Salvator Rosa",
+   "date": "ca. 1647",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP323414.jpg",
+   "sha1": "fb946428f0b44198b4d9baafb1874262c07375a8",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437508"
+  },
+  {
+   "file": "113.jpg",
+   "title": "Still Life of Grapes and Peaches",
+   "artist": "Panfilo Nuvolone",
+   "date": "ca. 1617",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23243-001.jpg",
+   "sha1": "1ffb6d549e37e180aa0d2faf94d3ffe97db10fdb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/816519"
+  },
+  {
+   "file": "114.jpg",
+   "title": "Bouquet of Flowers in a Vase",
+   "artist": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT7098.jpg",
+   "sha1": "ce2faab17b6e28b7efcddf2064f57312fcb8b85f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436525"
+  },
+  {
+   "file": "115.jpg",
+   "title": "Honfleur: Calvary",
+   "artist": "Camille Corot",
+   "date": "ca. 1830",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT10697.jpg",
+   "sha1": "b13d9a1f6661b1d78a72d23b3b0faae2ef696e20",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435972"
+  },
+  {
+   "file": "116.jpg",
+   "title": "The Crucifixion",
+   "artist": "Gerard David",
+   "date": "ca. 1495",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17230-001.jpg",
+   "sha1": "081c7f441c453d55adc49135c1a2c070f43f3d7a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436098"
+  },
+  {
+   "file": "117.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Bernardino Campi",
+   "date": "late 1560s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20209-001.jpg",
+   "sha1": "889ed52fc6326ca3e18ee147ec18abf204ad0162",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435835"
+  },
+  {
+   "file": "118.jpg",
+   "title": "Saint Julian",
+   "artist": "Taddeo Gaddi",
+   "date": "1340s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT4166.jpg",
+   "sha1": "377daf0790682c1d75caac3805f052214213cbfd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438020"
+  },
+  {
+   "file": "119.jpg",
+   "title": "Self-Portrait",
+   "artist": "Gerrit Dou",
+   "date": "ca. 1665",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145902.jpg",
+   "sha1": "a3107d3267eb792b49e7ebec62e5f717ad4940a6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436210"
+  },
+  {
+   "file": "120.jpg",
+   "title": "Still Life with Teapot and Fruit",
+   "artist": "Paul Gauguin",
+   "date": "1896",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1027.jpg",
+   "sha1": "27341db99bd0ce9e3d2bd649cb2ea87668ae2a4e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437999"
+  },
+  {
+   "file": "121.jpg",
+   "title": "Flowers in a Grotesque Vase",
+   "artist": "Orsola Maddalena Caccia",
+   "date": "ca. 1635",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19714-001.jpg",
+   "sha1": "3c635edab354677024cba30dd883ea042a8c6d81",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/816522"
+  },
+  {
+   "file": "122.jpg",
+   "title": "The Woman in the Waves",
+   "artist": "Gustave Courbet",
+   "date": "1868",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT887.jpg",
+   "sha1": "9a11ac7138d74cadddb2a882f24c691bf90caa80",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436004"
+  },
+  {
+   "file": "123.jpg",
+   "title": "Valley of the River Loire",
+   "artist": "Jules Dupré",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-38896-001.jpg",
+   "sha1": "75fbd8bbd83f5b00369d895bcf82505879fdb647",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438030"
+  },
+  {
+   "file": "124.jpg",
+   "title": "The Dispatch-Bearer",
+   "artist": "Alphonse-Marie-Adolphe de Neuville",
+   "date": "1880",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT228197.jpg",
+   "sha1": "a85036f61879b8037b2f5670b6bff113e0f3f2e2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437219"
+  },
+  {
+   "file": "125.jpg",
+   "title": "The Old Italian Woman",
+   "artist": "Edgar Degas",
+   "date": "1857",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25458-001.jpg",
+   "sha1": "d0db0feaebbb5d275ce867aee0e2c4757bccb562",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436120"
+  },
+  {
+   "file": "126.jpg",
+   "title": "Saint Vincent, Patron Saint of Lisbon",
+   "artist": "Frei Carlos",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT282013.jpg",
+   "sha1": "0ee83cea773eafffb51d07330d90852b9e3d9286",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435847"
+  },
+  {
+   "file": "127.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Lucia Anguissola",
+   "date": "ca. 1560",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/EP483.jpg",
+   "sha1": "071aae804c358e860c401bf91e20942f997e1cb0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436749"
+  },
+  {
+   "file": "128.jpg",
+   "title": "Still Life with Roses and Fruit",
+   "artist": "Henri Fantin-Latour",
+   "date": "1863",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8649.jpg",
+   "sha1": "acddde9accc6bf22bf211ab6dece9607ae5429b1",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436292"
+  },
+  {
+   "file": "129.jpg",
+   "title": "Bouquet of Flowers in a Roemer",
+   "artist": "Ambrosius Bosschaert the Elder",
+   "date": "ca. 1620",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-41727-001.jpg",
+   "sha1": "a6e8ecdb4789b331aa2e9b5109e5de49ad42c26a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/922227"
+  },
+  {
+   "file": "130.jpg",
+   "title": "Graziella",
+   "artist": "Jules-Joseph Lefebvre",
+   "date": "1878",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT209324.jpg",
+   "sha1": "282381db951b162f21ea2a0c72ac0a3161c47488",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436866"
+  },
+  {
+   "file": "131.jpg",
+   "title": "Sports on a Frozen River",
+   "artist": "Aert van der Neer",
+   "date": "ca. 1660",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146485.jpg",
+   "sha1": "b49d8194d07d3757d7dc8e4fe889c58afc92b826",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437192"
+  },
+  {
+   "file": "132.jpg",
+   "title": "The Antechamber of the Sala del Maggior Consiglio",
+   "artist": "Francesco Guardi",
+   "date": "ca. 1765–68",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT4167.jpg",
+   "sha1": "ee198abbb0044a9f501dab021487612c78a16422",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438023"
+  },
+  {
+   "file": "133.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Piero del Pollaiuolo (Piero di Jacopo Benci)",
+   "date": "ca. 1480",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24116-001.jpg",
+   "sha1": "4604ba1d91f059e42b85e74dd9a61f962e94a3ac",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437322"
+  },
+  {
+   "file": "134.jpg",
+   "title": "The Garden of the Tuileries on a Winter Afternoon",
+   "artist": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1559.jpg",
+   "sha1": "7acdf192d7c64b333a0fd46321e2867347f5afc7",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437314"
+  },
+  {
+   "file": "135.jpg",
+   "title": "Saint Lucy",
+   "artist": "Francesco Zaganelli (Francesco di Bosio)",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep30.95.292.bw.R.jpg",
+   "sha1": "6c91399bcd515c559bbdb511086cf54ff9b04b2e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437957"
+  },
+  {
+   "file": "136.jpg",
+   "title": "Roman Landscape",
+   "artist": "Arnold Böcklin",
+   "date": "ca. 1850–52",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23285-001.jpg",
+   "sha1": "2c5b78b514347da228dd094b0bdc3075e4110cdb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435684"
+  },
+  {
+   "file": "137.jpg",
+   "title": "Portrait of a Man",
+   "artist": "German (Nuremberg) Painter",
+   "date": "1491",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP164803.jpg",
+   "sha1": "9caff3e1c1e246a9d9c28b973266810a72e7d1b0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436480"
+  },
+  {
+   "file": "138.jpg",
+   "title": "Still Life with Apples and Pears",
+   "artist": "Paul Cézanne",
+   "date": "ca. 1891–92",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-049.jpg",
+   "sha1": "40a9f720ccfc2ce84be506ec1a339db21ef6fb9d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435883"
+  },
+  {
+   "file": "139.jpg",
+   "title": "Vase of Flowers in a Niche",
+   "artist": "Michel Bruno Bellengé",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP104644.jpg",
+   "sha1": "4a74b5cf99dc22906a1d5dc14240314b89df9bd9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435639"
+  },
+  {
+   "file": "140.jpg",
+   "title": "The Translation of the Holy House of Loreto",
+   "artist": "Saturnino Gatti",
+   "date": "ca. 1490",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP158156.jpg",
+   "sha1": "74837b1685b9645a4325cb98d418cf98f3250650",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436445"
+  },
+  {
+   "file": "141.jpg",
+   "title": "View from the Citadel Ramparts in Copenhagen by Moonlight",
+   "artist": "Martinus Rørbye",
+   "date": "1839",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-34305-001.jpg",
+   "sha1": "b213e8e5129a731c318a7fee38f56805e767240e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438952"
+  },
+  {
+   "file": "142.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Jean Marc Nattier",
+   "date": "1753",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8872.jpg",
+   "sha1": "7789064894ac5b86a9127484c214e7bbf731ea5b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437182"
+  },
+  {
+   "file": "143.jpg",
+   "title": "Saint Andrew",
+   "artist": "Simone Martini",
+   "date": "ca. 1326",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP343101.jpg",
+   "sha1": "c241978be9853ea26c2800c35dfaa31a3b01162f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437675"
+  },
+  {
+   "file": "144.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Giovanni di Francesco del Cervelliera",
+   "date": "ca. 1445",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP161259.jpg",
+   "sha1": "f334b20d7f27bc83687095a3fe94776e4e78a869",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437859"
+  },
+  {
+   "file": "145.jpg",
+   "title": "Still Life with Peaches and Grapes",
+   "artist": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23203-001.jpg",
+   "sha1": "78d210766e82aa9d0e1dcbf238c94e7990c0fe40",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437428"
+  },
+  {
+   "file": "146.jpg",
+   "title": "Vase of Flowers and Conch Shell",
+   "artist": "Anne Vallayer-Coster",
+   "date": "1780",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17394-001.jpg",
+   "sha1": "622847afd914020ce6d5690123807d361407fff4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437864"
+  },
+  {
+   "file": "147.jpg",
+   "title": "River View with a Village Church",
+   "artist": "Jan van Goyen",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143185.jpg",
+   "sha1": "97afa12306a22fec2158142ac856da56c07c6e46",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436560"
+  },
+  {
+   "file": "148.jpg",
+   "title": "Portrait of a Venetian Senator",
+   "artist": "Catena (Vincenzo di Biagio)",
+   "date": "ca. 1525",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22885-001.jpg",
+   "sha1": "45011c80d0fc1a8a16ba99ad0e54ed9ae02bd597",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435860"
+  },
+  {
+   "file": "149.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Giovanni Battista Gaulli (Il Baciccio)",
+   "date": "ca. 1670s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP341866.jpg",
+   "sha1": "6af5fbb15f0744d3493a1c22199f4ac98b6f732b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/643540"
+  },
+  {
+   "file": "150.jpg",
+   "title": "The Garden of the Tuileries on a Winter Afternoon",
+   "artist": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-037.jpg",
+   "sha1": "26a5a7821ac4984f8d938b7ab37595ef5ec39458",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437312"
+  },
+  {
+   "file": "151.jpg",
+   "title": "Saint Maurice",
+   "artist": "Lucas Cranach the Elder and Workshop",
+   "date": "ca. 1520–25",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP344253.jpg",
+   "sha1": "2ddcef11e8ff9b43129c74d493d127a01961450e",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/439081"
+  },
+  {
+   "file": "152.jpg",
+   "title": "Portrait of a Child",
+   "artist": "Camille Corot",
+   "date": "ca. 1835",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT872.jpg",
+   "sha1": "8214bfdf2d02802255c6d692df6aabde1a7191c8",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435980"
+  },
+  {
+   "file": "153.jpg",
+   "title": "Still Life: A Banqueting Scene",
+   "artist": "Jan Davidsz de Heem",
+   "date": "ca. 1640–41",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP104986.jpg",
+   "sha1": "aae366b82d3c9322030b0b3598b86586d2b3cc23",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436637"
+  },
+  {
+   "file": "154.jpg",
+   "title": "Princess Pauline Metternich (1836–1921) on the Beach",
+   "artist": "Eugène Boudin",
+   "date": "ca. 1865–67",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT4425.jpg",
+   "sha1": "84a316962dde9436c32b596fc8b38fc688917954",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437988"
+  },
+  {
+   "file": "155.jpg",
+   "title": "Alexander the Great Rescued from the River Cydnus",
+   "artist": "Pietro Testa",
+   "date": "ca. 1650",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22844-001.jpg",
+   "sha1": "9d9169222d2ec7c377660b87526fef1d74e4430d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437784"
+  },
+  {
+   "file": "156.jpg",
+   "title": "Portrait of a Man, Possibly Nicolaes Pietersz Duyst van Voorhout (born about 1600, died 1650)",
+   "artist": "Frans Hals",
+   "date": "ca. 1636–38",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124055.jpg",
+   "sha1": "46d962b2ec863623446743401315e6f209308cab",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436621"
+  },
+  {
+   "file": "157.jpg",
+   "title": "A Woman with a Dog",
+   "artist": "Giacomo Ceruti",
+   "date": "1740s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-29214-001.jpg",
+   "sha1": "b2c2d9c2007ca4e9a6735f984cfe8f3ad1b51763",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435864"
+  },
+  {
+   "file": "158.jpg",
+   "title": "The Monet Family in Their Garden at Argenteuil",
+   "artist": "Edouard Manet",
+   "date": "1874",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25465-001.jpg",
+   "sha1": "2a40443f3bc3bb9876bb3bb681199088911e878f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436965"
+  },
+  {
+   "file": "159.jpg",
+   "title": "Saint Alexander",
+   "artist": "Fra Angelico (Guido di Pietro)",
+   "date": "ca. 1425",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19582-001.jpg",
+   "sha1": "7b467abc42d55a37773341ef1f5877e0b4695a8d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435576"
+  },
+  {
+   "file": "160.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Master of the Castello Nativity",
+   "date": "probably 1450s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP161261.jpg",
+   "sha1": "6d8da260abaad55af440457cc48fe040874a0e2c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437000"
+  },
+  {
+   "file": "161.jpg",
+   "title": "Still Life with Apples and Pitcher",
+   "artist": "Camille Pissarro",
+   "date": "1872",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21958-001.jpg",
+   "sha1": "8d6d27c9ed1f13a7343691eeea39278c7bf02cea",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437317"
+  },
+  {
+   "file": "162.jpg",
+   "title": "Still Life with Flowers and Prickly Pears",
+   "artist": "Auguste Renoir",
+   "date": "ca. 1885",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP257756.jpg",
+   "sha1": "5be0c6b9479ab5bab12a7868aba322edc91ff04b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/441104"
+  },
+  {
+   "file": "163.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Johann Nikolaus Grooth",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep22.174.bw.R.jpg",
+   "sha1": "c8e06e0eaf3e0797efdc1f9751f2ba7cb7549922",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436591"
+  },
+  {
+   "file": "164.jpg",
+   "title": "The Garden of the Tuileries on a Spring Morning",
+   "artist": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1042.jpg",
+   "sha1": "2258bc1338f7d393d158b6d77196329a4d8d0831",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437313"
+  },
+  {
+   "file": "165.jpg",
+   "title": "Saint Adalbert and Saint Procopius",
+   "artist": "Master of Eggenburg",
+   "date": "ca. 1490–1500",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP164824.jpg",
+   "sha1": "8a358ff9172247fb8cf4780d306fe100b7fd8f07",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437004"
+  },
+  {
+   "file": "166.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Cornelis de Vos",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep89.15.37.jpg",
+   "sha1": "8ab41d8ec4915ff8e7206e59c7d6ce9f488f02a3",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437917"
+  },
+  {
+   "file": "167.jpg",
+   "title": "Still Life with a Glass and Oysters",
+   "artist": "Jan Davidsz de Heem",
+   "date": "ca. 1640",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP147903.jpg",
+   "sha1": "8395302134146c19439e1431078895e596f12bad",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436636"
+  },
+  {
+   "file": "168.jpg",
+   "title": "Kynance",
+   "artist": "John Brett",
+   "date": "1888",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169651.jpg",
+   "sha1": "6771d913aed58ab2b249241080a4de93a189ce9c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435775"
+  },
+  {
+   "file": "169.jpg",
+   "title": "The Huis ten Bosch at The Hague and Its Formal Garden (View from the South)",
+   "artist": "Jan van der Heyden",
+   "date": "ca. 1668–70",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145408.jpg",
+   "sha1": "4d4f76735029f9f7f6a6274acd1136437a64a884",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436647"
+  },
+  {
+   "file": "170.jpg",
+   "title": "Saint John the Baptist; Saint Francis Receiving the Stigmata",
+   "artist": "Gerard David",
+   "date": "ca. 1485–90",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18296-019.jpg",
+   "sha1": "52f6ec1c0f7510e0c606a5a89c5b122bc6eb5948",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438385"
+  },
+  {
+   "file": "171.jpg",
+   "title": "Landscape at Sunset",
+   "artist": "Aert van der Neer",
+   "date": "1650s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146446.jpg",
+   "sha1": "d589c94a034a0a104cae39823fb56c8328e4d810",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437191"
+  },
+  {
+   "file": "172.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Hugo van der Goes",
+   "date": "ca. 1475",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP347299.jpg",
+   "sha1": "fb47aa68971a49757ee99f015578083d97be4bb1",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436521"
+  },
+  {
+   "file": "173.jpg",
+   "title": "A Bouquet of Flowers in a Crystal Vase",
+   "artist": "Nicolaes van Veerendael",
+   "date": "1662",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT202022.jpg",
+   "sha1": "c3e80265475f3d5dc78ed6f8b83f312cf7a668cd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437867"
+  },
+  {
+   "file": "174.jpg",
+   "title": "Christ Blessing, Surrounded by a Donor Family",
+   "artist": "German Painter",
+   "date": "ca. 1573–82",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT302497.jpg",
+   "sha1": "a0241c087cd05eace51601f0fb0702ee0fb672db",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437466"
+  },
+  {
+   "file": "175.jpg",
+   "title": "The Huis ten Bosch at The Hague and Its Formal Garden (View from the East)",
+   "artist": "Jan van der Heyden",
+   "date": "ca. 1668–70",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145409.jpg",
+   "sha1": "11215443d4014d59a3dba1b4f9e3e418c7e2e36f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436648"
+  },
+  {
+   "file": "176.jpg",
+   "title": "Saint Andrew",
+   "artist": "Simone Martini",
+   "date": "ca. 1317–19",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168806.jpg",
+   "sha1": "a8eeec0cef52e160d3f05ac517c6203681e3ed66",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437676"
+  },
+  {
+   "file": "177.jpg",
+   "title": "A Classical Landscape",
+   "artist": "Sébastien Bourdon",
+   "date": "probably 1660s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP123839.jpg",
+   "sha1": "65a5ee716e1ea97a411d032875ac57e22f1127ea",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435756"
+  },
+  {
+   "file": "178.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Francesco Montemezzano",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20210-001.jpg",
+   "sha1": "78565f030b430396e3552be7b5ef1840c177757d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437146"
+  },
+  {
+   "file": "179.jpg",
+   "title": "Still Life with a Vase of Flowers, Melon, Peaches, and Grapes",
+   "artist": "Charlotte Eustache Sophie de Fuligny Damas, marquise de Grollier",
+   "date": "1780",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25141-001.jpg",
+   "sha1": "e4845ee6700615ba8d54bf01b4f561ea3632b2ad",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/888924"
+  },
+  {
+   "file": "180.jpg",
+   "title": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
+   "artist": "Paul Cézanne",
+   "date": "1882–85",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20099-001.jpg",
+   "sha1": "3f5e99402c77187726932b1ec600736cd4667ff2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435877"
+  },
+  {
+   "file": "181.jpg",
+   "title": "Virgin and Child",
+   "artist": "Netherlandish (Bruges) Painter",
+   "date": "ca. 1495–1500",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT7239.jpg",
+   "sha1": "9ecb1bf90b063c25368766345ad1d67edfadb3fb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437337"
+  },
+  {
+   "file": "182.jpg",
+   "title": "Saint Bartholomew",
+   "artist": "Simone Martini",
+   "date": "ca. 1317–19",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-12431-001.jpg",
+   "sha1": "1ee99f6f50dffcf127fc3dc8a80b2bbbf81ae017",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437677"
+  },
+  {
+   "file": "183.jpg",
+   "title": "A Brazilian Landscape",
+   "artist": "Frans Post",
+   "date": "1650",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145952.jpg",
+   "sha1": "f31208eea8e0c9a4a4cbe3607fdfbfd35d1db082",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437323"
+  },
+  {
+   "file": "184.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Corneille de Lyon",
+   "date": "ca. 1540–50",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP365508.jpg",
+   "sha1": "5a3dd6dc3abe8e976330776f60d03e8e3d8b1e03",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435951"
+  },
+  {
+   "file": "185.jpg",
+   "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+   "artist": "Edgar Degas",
+   "date": "1865",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25460-001.jpg",
+   "sha1": "005a7de8400766a1f24531e826df8f9d3667f367",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436121"
+  },
+  {
+   "file": "186.jpg",
+   "title": "Fish Market",
+   "artist": "Joachim Beuckelaer",
+   "date": "1568",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP375107.jpg",
+   "sha1": "24f7ec996d99b64723da135d4fba890024bcfd35",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/679844"
+  },
+  {
+   "file": "187.jpg",
+   "title": "The Capture of Carthage",
+   "artist": "Giovanni Battista Tiepolo",
+   "date": "1725–29",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1445b.jpg",
+   "sha1": "ab4e7c288599792ab145883bdbef7f7c6cca8352",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437795"
+  },
+  {
+   "file": "188.jpg",
+   "title": "Saint Matthias",
+   "artist": "Simone Martini",
+   "date": "ca. 1317–19",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168805.jpg",
+   "sha1": "af0639b93eba2935fe53f3e52671cd87593ec653",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437678"
+  },
+  {
+   "file": "189.jpg",
+   "title": "Landscape with a Cottage",
+   "artist": "Pieter de Molijn",
+   "date": "1629",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146459.jpg",
+   "sha1": "337dcadc70021a3e6362dfbdc84826ae2c04b0bd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437102"
+  },
+  {
+   "file": "190.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Johannes Verspronck",
+   "date": "1645",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143176.jpg",
+   "sha1": "622383e5ce3662e1b556af039f45d306177b4229",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437893"
+  },
+  {
+   "file": "191.jpg",
+   "title": "Still Life with Jar, Cup, and Apples",
+   "artist": "Paul Cézanne",
+   "date": "ca. 1877",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130322.jpg",
+   "sha1": "e132fc33907f90bea486c1773633e3a380958a32",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435884"
+  },
+  {
+   "file": "192.jpg",
+   "title": "Nymph and Putti; Nymph with a Wreath and Putti with Garlands of Flowers",
+   "artist": "Piat Joseph Sauvage",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP253872.jpg",
+   "sha1": "e94b3e08bd731ae5b9753d889548daf5a7283e2f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437620"
+  },
+  {
+   "file": "193.jpg",
+   "title": "A Huntsman and a Peasant Woman by the Isar River with a View of Munich",
+   "artist": "Wilhelm von Kobell",
+   "date": "1823",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/SFvonKobellHuntsman.jpg",
+   "sha1": "5a5af671e67f405ec383c5899b5f821f22078b69",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438118"
+  },
+  {
+   "file": "194.jpg",
+   "title": "Venice: The Rialto",
+   "artist": "Francesco Guardi",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8848.jpg",
+   "sha1": "216e624fbf678d5cae6aa66a6201e189d3f92744",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436601"
+  },
+  {
+   "file": "195.jpg",
+   "title": "Strawberries",
+   "artist": "Edouard Manet",
+   "date": "ca. 1882",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep56.230.1.R.jpg",
+   "sha1": "d49615e9bbf64ee83945f21e83fc85b02f7aeacd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436963"
+  },
+  {
+   "file": "196.jpg",
+   "title": "Saint Thomas",
+   "artist": "Simone Martini",
+   "date": "ca. 1317–19",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168803.jpg",
+   "sha1": "e97e5466382d6a02f8b69424b3bd059d4d433891",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437679"
+  },
+  {
+   "file": "197.jpg",
+   "title": "Heroic Landscape with Rainbow",
+   "artist": "Joseph Anton Koch",
+   "date": "1824",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP224123.jpg",
+   "sha1": "1f89fb99a75bf4afff245e5e5e9b6241cee314cd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/439844"
+  },
+  {
+   "file": "198.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Spanish (Andalusian) Painter",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22886-001.jpg",
+   "sha1": "9024a9f4dabf2dcc0d5a4c7acc1296f7c320d5f4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437728"
+  },
+  {
+   "file": "199.jpg",
+   "title": "Still Life of Fruit and Game",
+   "artist": "Pieter van Overschee",
+   "date": "1645",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep22.45.10.bw.R.jpg",
+   "sha1": "2276167b9ed6673ce76d0717830818f6a479d346",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437238"
+  },
+  {
+   "file": "200.jpg",
+   "title": "Oleanders",
+   "artist": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1494.jpg",
+   "sha1": "4d8917ed9b9d7f8c6033f974ade03f5c4a495a87",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436530"
+  },
+  {
+   "file": "201.jpg",
+   "title": "The Dream of Aeneas",
+   "artist": "Salvator Rosa",
+   "date": "1660–65",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP160249.jpg",
+   "sha1": "d4d217e0729fce440e36e4fd65b4afa6ed30ecb8",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437507"
+  },
+  {
+   "file": "202.jpg",
+   "title": "Saint Silvester Gozzolini",
+   "artist": "Segna di Buonaventura",
+   "date": "1320s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP333089.jpg",
+   "sha1": "998732f6fa7e1119b65beca75dba07a7419a7fbf",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/442749"
+  },
+  {
+   "file": "203.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Anthony van Dyck",
+   "date": "ca. 1618",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP361123.jpg",
+   "sha1": "e4ec42e136bdcfd16ad4daed76b8e46dac0cceec",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436254"
+  },
+  {
+   "file": "204.jpg",
+   "title": "Still Life with a Ginger Jar and Eggplants",
+   "artist": "Paul Cézanne",
+   "date": "1893–94",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20100-001.jpg",
+   "sha1": "1e4f6531ebb648a9a4db7ff64809a2ddca2aeca0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435881"
+  },
+  {
+   "file": "205.jpg",
+   "title": "The Banks of the Oise",
+   "artist": "Charles-François Daubigny",
+   "date": "1863",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19019-001.jpg",
+   "sha1": "62f5de08f8118025d21f35e5afd8062c14159d58",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436080"
+  },
+  {
+   "file": "206.jpg",
+   "title": "Portrait of a Man with a Hebrew Tablet",
+   "artist": "Antonio Campi",
+   "date": "ca. 1575",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-35807-001.jpg",
+   "sha1": "ee60deb4591d0a7208e43c02e3b56f1faef20737",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/906341"
+  },
+  {
+   "file": "207.jpg",
+   "title": "The Streetwalker",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "ca. 1890–91",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT10262.jpg",
+   "sha1": "475a351ac3906e5aac0fd1cd3d62d4a6c3d8798f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438016"
+  },
+  {
+   "file": "208.jpg",
+   "title": "Saint Paul",
+   "artist": "Lippo Memmi (Filippo di Memmo)",
+   "date": "ca. 1330",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP295031.jpg",
+   "sha1": "f18ae55647bb607d7e7b00cb727f2d631b1449f6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437065"
+  },
+  {
+   "file": "209.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Domenico Ghirlandaio (Domenico Bigordi)",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP161257.jpg",
+   "sha1": "5b83584b03b76de37173558a81ae0d402dd86e3a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436490"
+  },
+  {
+   "file": "210.jpg",
+   "title": "Still Life with Fruit, Glassware, and a Wanli Bowl",
+   "artist": "Willem Kalf",
+   "date": "1659",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145932.jpg",
+   "sha1": "6da189f681ba443edca45c5fe7faf4315bf1f6a2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436805"
+  },
+  {
+   "file": "211.jpg",
+   "title": "The Gulf of Marseille Seen from L'Estaque",
+   "artist": "Paul Cézanne",
+   "date": "ca. 1885",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1029.jpg",
+   "sha1": "9bfc8e9d38d92e8fce7c2980a5c649fa3b222e81",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435872"
+  },
+  {
+   "file": "212.jpg",
+   "title": "Midas Washing at the Source of the Pactolus",
+   "artist": "Nicolas Poussin",
+   "date": "ca. 1627",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP123854.jpg",
+   "sha1": "af781db542a691576d62706a3fff1e5db7f04b26",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437328"
+  },
+  {
+   "file": "213.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Nicolaes Maes",
+   "date": "ca. 1665–70",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143153.jpg",
+   "sha1": "9b36d3742609de698b960a445885501801226bdf",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436933"
+  },
+  {
+   "file": "214.jpg",
+   "title": "Peonies",
+   "artist": "Edouard Manet",
+   "date": "1864–65",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP123836.jpg",
+   "sha1": "22100bdbad15ae184eda45468a09dffeffa4b1fd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436961"
+  },
+  {
+   "file": "215.jpg",
+   "title": "Saint Paul",
+   "artist": "Niccolò di Buonaccorso",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep41.190.531.bw.R.jpg",
+   "sha1": "8374d60a761160f83e8b3342619c158102a11c63",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437221"
+  },
+  {
+   "file": "216.jpg",
+   "title": "Landscape at Saint-Ouen",
+   "artist": "Georges Seurat",
+   "date": "1878 or 1879",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19196-001.jpg",
+   "sha1": "351308725dfeb851d78f40570811c77bdeee13d7",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437657"
+  },
+  {
+   "file": "217.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Italian Painter",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22883-001.jpg",
+   "sha1": "cda80c2d89bcd4c3fc2abd3858793e3e93646b81",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437843"
+  },
+  {
+   "file": "218.jpg",
+   "title": "Still Life with Apples and a Pot of Primroses",
+   "artist": "Paul Cézanne",
+   "date": "ca. 1890",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT47.jpg",
+   "sha1": "68181cf8815664a218c0f9e2a2f38ae0a662b7dd",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435882"
+  },
+  {
+   "file": "219.jpg",
+   "title": "Irises",
+   "artist": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+   "sha1": "7ea01ddb00f59ed4407e63918cb114c327e0f47f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436528"
+  },
+  {
+   "file": "220.jpg",
+   "title": "The Apotheosis of the Spanish Monarchy",
+   "artist": "Giovanni Battista Tiepolo",
+   "date": "1760s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT5155.jpg",
+   "sha1": "e6011f55c7714767ff5646579e88779eb3410883",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437792"
+  },
+  {
+   "file": "221.jpg",
+   "title": "View of the Seine",
+   "artist": "Georges Seurat",
+   "date": "1882–83",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19197-001.jpg",
+   "sha1": "62837b793e9ee15704949bc86cd45cb8fa0dd43d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437659"
+  },
+  {
+   "file": "222.jpg",
+   "title": "The Island of San Michele, Venice",
+   "artist": "Francesco Guardi",
+   "date": "1770s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/Wrightsman23.jpg",
+   "sha1": "21ac23734404c40f29ca97afb083669030358deb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438117"
+  },
+  {
+   "file": "223.jpg",
+   "title": "Young Woman Peeling Apples",
+   "artist": "Nicolaes Maes",
+   "date": "ca. 1655",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145905.jpg",
+   "sha1": "f0d03e51489076d6659fceb6b9e904548e4c8ce1",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436934"
+  },
+  {
+   "file": "224.jpg",
+   "title": "Saint Lucy and Her Mother at the Shrine of Saint Agatha; Saint Lucy Giving Alms; Saint Lucy before Paschasius; Saint Lucy Resisting Efforts to Move Her",
+   "artist": "Giovanni di Bartolommeo Cristiani",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24194-001.jpg",
+   "sha1": "ab836969969ffc5216c68a6de904f7c45c36a2ce",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436050"
+  },
+  {
+   "file": "225.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+   "date": "shortly after 1497",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8842.jpg",
+   "sha1": "10f8f614ab6dbba5438e6463a3169702044c7fbc",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435615"
+  },
+  {
+   "file": "226.jpg",
+   "title": "Still Life with a Skull and a Writing Quill",
+   "artist": "Pieter Claesz",
+   "date": "1628",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145929.jpg",
+   "sha1": "70f765196756d10d1d3f322e589d4ea90d49712b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435904"
+  },
+  {
+   "file": "227.jpg",
+   "title": "Pansies",
+   "artist": "Henri Fantin-Latour",
+   "date": "1903",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17401-001.jpg",
+   "sha1": "af05a8ae9e0a304c3ce68655f46398f87a6d2234",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437985"
+  },
+  {
+   "file": "228.jpg",
+   "title": "Ovid among the Scythians",
+   "artist": "Eugène Delacroix",
+   "date": "1862",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP159761.jpg",
+   "sha1": "fea98154f04c5757e341b80e55fbf94b69ef80e7",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/439631"
+  },
+  {
+   "file": "229.jpg",
+   "title": "On the Seine",
+   "artist": "Martín Rico y Ortega",
+   "date": "1869",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP267031.jpg",
+   "sha1": "629259e41d18d445bc557ea560b0d8fc5b4a2bff",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437461"
+  },
+  {
+   "file": "230.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Jan van Ravesteyn",
+   "date": "1635",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143159.jpg",
+   "sha1": "c68361e85660713a505d120fa23d855d30439341",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437374"
+  },
+  {
+   "file": "231.jpg",
+   "title": "Schloss Milkel in Moonlight",
+   "artist": "Carl Gustav Carus",
+   "date": "ca. 1833–35",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-16387-001.jpg",
+   "sha1": "9f9ce559383e7059f387cd60039b3e50ae2c0649",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/788905"
+  },
+  {
+   "file": "232.jpg",
+   "title": "Still Life with Poppy, Insects, and Reptiles",
+   "artist": "Otto Marseus van Schrieck",
+   "date": "ca. 1670",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145933.jpg",
+   "sha1": "59350c914b7ee76e6cfa83858a7f6b273eb56307",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436976"
+  },
+  {
+   "file": "233.jpg",
+   "title": "Bouquet in a Chinese Vase",
+   "artist": "Odilon Redon",
+   "date": "ca. 1912–14",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP240599.jpg",
+   "sha1": "6819b3e9965a7baba9c1114d9728ab7c6754a4bf",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437378"
+  },
+  {
+   "file": "234.jpg",
+   "title": "The Two Sisters",
+   "artist": "Jean Honoré Fragonard",
+   "date": "ca. 1769–70",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-1012-01.jpg",
+   "sha1": "fd7ac4a0b53dbb4e7ef88365a393c678f4bad494",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436326"
+  },
+  {
+   "file": "235.jpg",
+   "title": "Picquigny",
+   "artist": "Frits Thaulow",
+   "date": "1899",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22562-001.jpg",
+   "sha1": "b9cd0701078cde0242084c2f3a750f93a961535c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/852668"
+  },
+  {
+   "file": "236.jpg",
+   "title": "The Adoration of the Shepherds",
+   "artist": "Marcellus Coffermans",
+   "date": "ca. 1550",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23270-001.jpg",
+   "sha1": "45344c1af7d9f2c4a6441dceb0727d298af339a6",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435917"
+  },
+  {
+   "file": "237.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1633",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145913.jpg",
+   "sha1": "9b27a8376603a7ce862026262139d2af217a60a4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437390"
+  },
+  {
+   "file": "238.jpg",
+   "title": "Saint George",
+   "artist": "Russian Painter",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/EP446.jpg",
+   "sha1": "852af3b7ec7d2857114c72d5cadd573503901633",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437558"
+  },
+  {
+   "file": "239.jpg",
+   "title": "Winter Landscape, Holland",
+   "artist": "Barend Cornelis Koekkoek",
+   "date": "1833",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143197.jpg",
+   "sha1": "7ac2e6b5b4a98591bc9c97f17c7debaade2aa03c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436826"
+  },
+  {
+   "file": "240.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Andrea del Sarto (Andrea d'Agnolo)",
+   "date": "1528–29",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19632-001.jpg",
+   "sha1": "5e624e0badd4d9d367bdfd07fbaead271f6bcce9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437610"
+  },
+  {
+   "file": "241.jpg",
+   "title": "Still Life with Shells and a Chip-Wood Box",
+   "artist": "Sebastian Stoskopff",
+   "date": "late 1620s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25756-001.jpg",
+   "sha1": "0bc63fdcd4b3a9c936184344fd84ac469051edb2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438543"
+  },
+  {
+   "file": "242.jpg",
+   "title": "Roses in a Bowl",
+   "artist": "Henri Fantin-Latour",
+   "date": "1883",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT10260.jpg",
+   "sha1": "a9c08195d0f8b1745f3cff42790552dfe8e5db56",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437995"
+  },
+  {
+   "file": "243.jpg",
+   "title": "The Pelkus Gate near Utrecht",
+   "artist": "Jan van Goyen",
+   "date": "1646",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145926.jpg",
+   "sha1": "4432a9cf5f6116825ef8aa95b97b1b0114f58b65",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436557"
+  },
+  {
+   "file": "244.jpg",
+   "title": "Virgin and Child with Four Angels",
+   "artist": "Gerard David",
+   "date": "ca. 1510–15",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-1410-001.jpg",
+   "sha1": "b991cad6e14a4f87070e34306ccf6845de64c4e9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436102"
+  },
+  {
+   "file": "245.jpg",
+   "title": "Young Man Holding a Book",
+   "artist": "Master of the View of Saint Gudula",
+   "date": "ca. 1480",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP282434.jpg",
+   "sha1": "c1ea14c99c52e043fd63b705d92231eca3d360df",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437030"
+  },
+  {
+   "file": "246.jpg",
+   "title": "Landscape with Cattle",
+   "artist": "Jacob van Strij",
+   "date": "probably ca. 1800",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143202.jpg",
+   "sha1": "0924d0c84622650ae1e16b9f9efcb6b74232cc50",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437760"
+  },
+  {
+   "file": "247.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "date": "ca. 1655–60",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145947.jpg",
+   "sha1": "2044be785de2a88916aea6c1c5bfb5b6b444fc7f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437400"
+  },
+  {
+   "file": "248.jpg",
+   "title": "Still Life with Oysters, a Silver Tazza, and Glassware",
+   "artist": "Willem Claesz Heda",
+   "date": "1635",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP120415.jpg",
+   "sha1": "940818434be631fdc55a7d756e5afd6b52065805",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438376"
+  },
+  {
+   "file": "249.jpg",
+   "title": "Bouquet of Chrysanthemums",
+   "artist": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1877.jpg",
+   "sha1": "2aa48a6d9f6d83796ab30d18b6549bbddeb20db4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438012"
+  },
+  {
+   "file": "250.jpg",
+   "title": "Sunflowers",
+   "artist": "Vincent van Gogh",
+   "date": "1887",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-41223-001.jpg",
+   "sha1": "c53ee3cee0f896973f1237b307e6f5b15901ebd7",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436524"
+  },
+  {
+   "file": "251.jpg",
+   "title": "Tea",
+   "artist": "James Tissot",
+   "date": "1872",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24385-001.jpg",
+   "sha1": "c7675c205fd3279476ee4233b7ab42af28cde594",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438098"
+  },
+  {
+   "file": "252.jpg",
+   "title": "Portrait of a Man, probably a Member of the Van Beresteyn Family",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1632",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP121326.jpg",
+   "sha1": "09891b7cd9f212ada030b06cd68d4670dc2744ea",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437386"
+  },
+  {
+   "file": "253.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Willem Wissing",
+   "date": "ca. 1687",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169636.jpg",
+   "sha1": "fc8ddb9b30744a4f9ff8639e60a4a1f0a6dc11b5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437945"
+  },
+  {
+   "file": "254.jpg",
+   "title": "The Servant Justified",
+   "artist": "Nicolas Lancret",
+   "date": "ca. 1740",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19457-001.jpg",
+   "sha1": "ccbdcf054f9c6bf2f5470d338f7696bcfd946e61",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438726"
+  },
+  {
+   "file": "255.jpg",
+   "title": "Saint Michael",
+   "artist": "Neroccio de' Landi",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep07.24.24.v.bw.R.jpg",
+   "sha1": "40f488e98e77cce4b4892fb8ae5b91550dc93c87",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437196"
+  },
+  {
+   "file": "256.jpg",
+   "title": "An Extensive Wooded Landscape",
+   "artist": "Philips Koninck",
+   "date": "1670s",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146508.jpg",
+   "sha1": "4dd386dd9d60b96c925e22eb232a195598a69d30",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436831"
+  },
+  {
+   "file": "257.jpg",
+   "title": "Still Life with Silver and Gold Plate, Shells, and a Sword",
+   "artist": "Meiffren Conte",
+   "date": "fourth quarter 17th century",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP289172.jpg",
+   "sha1": "d92367f98fa14fe374e2095ba2509b7d244975b0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/442356"
+  },
+  {
+   "file": "258.jpg",
+   "title": "Ia Orana Maria (Hail Mary)",
+   "artist": "Paul Gauguin",
+   "date": "1891",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1025.jpg",
+   "sha1": "12a4868017ca4365d096c0130d967ecbefba25fb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438821"
+  },
+  {
+   "file": "259.jpg",
+   "title": "Two Tahitian Women",
+   "artist": "Paul Gauguin",
+   "date": "1899",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1342.jpg",
+   "sha1": "444029a16f1bc1dffc2312001a61692e0e2855ee",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436446"
+  },
+  {
+   "file": "260.jpg",
+   "title": "Christ Crowned with Thorns (Ecce Homo), and the Mourning Virgin (Mater Dolorosa)",
+   "artist": "Adriaen Isenbrant",
+   "date": "ca. 1530–40",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26164-001.jpg",
+   "sha1": "4523f60831afc9940b25f6db8ada0d8dfecb06aa",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436721"
+  },
+  {
+   "file": "261.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Netherlandish Painter",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-44523-001.jpg",
+   "sha1": "85df13c43af3700667116af8c6ddf764be0ccf87",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437207"
+  },
+  {
+   "file": "262.jpg",
+   "title": "Poplars, Eragny",
+   "artist": "Camille Pissarro",
+   "date": "1895",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1866.jpg",
+   "sha1": "7dba286e3952fe7f6951c66c38f2c0a189bb4ff1",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437307"
+  },
+  {
+   "file": "263.jpg",
+   "title": "Saint Michael",
+   "artist": "Neroccio de' Landi",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep07.241.bw.R.jpg",
+   "sha1": "6244f5a9982db34eede69209bf6334d2d773917c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437197"
+  },
+  {
+   "file": "264.jpg",
+   "title": "Mountainous Landscape at Vicovaro",
+   "artist": "Simon Denis",
+   "date": "ca. 1786–97",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169450.jpg",
+   "sha1": "14a271997ff3ca75f612065a27cbbe3a850dbb26",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438640"
+  },
+  {
+   "file": "265.jpg",
+   "title": "Portrait of a Woman",
+   "artist": "Bernhard Strigel",
+   "date": "ca. 1510–15",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280381.jpg",
+   "sha1": "b7f227a88db5666547acf00545be00d0cadd04cc",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437759"
+  },
+  {
+   "file": "266.jpg",
+   "title": "Basket of Fruit",
+   "artist": "Bartolomeo Cavarozzi",
+   "date": "ca. 1620",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19711-001.jpg",
+   "sha1": "ff318bc9d30052f305fe442fe5f9075fa08b418d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/816624"
+  },
+  {
+   "file": "267.jpg",
+   "title": "The Feast of Acheloüs",
+   "artist": "Peter Paul Rubens",
+   "date": "ca. 1615",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1581.jpg",
+   "sha1": "49b9e4671e393574dda0d8f47ba2a1bf6e6bd11b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437525"
+  },
+  {
+   "file": "268.jpg",
+   "title": "Saint Francis of Assisi",
+   "artist": "Antoniazzo Romano (Antonio di Benedetto Aquilio)",
+   "date": "ca. 1480–81",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17151-001.jpg",
+   "sha1": "fb2c0bea41b3cf5703584b730bdb6e4cc3cc268b",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/692597"
+  },
+  {
+   "file": "269.jpg",
+   "title": "Mountainous Landscape at Tivoli",
+   "artist": "Simon Denis",
+   "date": "ca. 1786–97",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169451.jpg",
+   "sha1": "dbf5efdf7b80010c31fccd287d32ebd0f39b5ba3",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/438641"
+  },
+  {
+   "file": "270.jpg",
+   "title": "Still Life: A Basket of Grapes and Other Fruit",
+   "artist": "Jacob van Hulsdonck",
+   "date": "probably ca. 1635–45",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/ep64.294.bw.R.jpg",
+   "sha1": "662903d6ccfc292144dfdc8bb091937c6119f58d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436698"
+  },
+  {
+   "file": "271.jpg",
+   "title": "In the Meadow",
+   "artist": "Auguste Renoir",
+   "date": "1888–92",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1398.jpg",
+   "sha1": "26641b69301ea62207b5fb9b03097277062192d5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437434"
+  },
+  {
+   "file": "272.jpg",
+   "title": "The Fishing Boat",
+   "artist": "Gustave Courbet",
+   "date": "1865",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-031.jpg",
+   "sha1": "e9bdc53d8a61fa3676f6e997a0c073d76dee1934",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436012"
+  },
+  {
+   "file": "273.jpg",
+   "title": "Madonna and Child Enthroned",
+   "artist": "Paolo Veneziano",
+   "date": "ca. 1350",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/EP178.jpg",
+   "sha1": "7c409b22b09838511618287118aed2c0aba3d67d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437249"
+  },
+  {
+   "file": "274.jpg",
+   "title": "Amusement at the Court",
+   "artist": "Johann Georg Platzer",
+   "date": "ca. 1738",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-41726-001.jpg",
+   "sha1": "57e3fc4a545a315faadc0b13fd132cc81b274b8c",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/925118"
+  },
+  {
+   "file": "275.jpg",
+   "title": "Saint Catherine of Alexandria",
+   "artist": "Bernardo Cavallino",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP285749.jpg",
+   "sha1": "ca6573ed9f1a5230d8e5b7dd150c381716c598d4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435861"
+  },
+  {
+   "file": "276.jpg",
+   "title": "Classical Landscape with Figures",
+   "artist": "Henri Mauperché",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23425-001.jpg",
+   "sha1": "3a6b440a0343c877bc8a6a95b5bb54f98817ab7d",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437039"
+  },
+  {
+   "file": "277.jpg",
+   "title": "Self-Portrait at Spurveskjul",
+   "artist": "Vilhelm Hammershøi",
+   "date": "1911",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19037-001.jpg",
+   "sha1": "c0f2b763f06c061166310734daa01dbb4b3785a9",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/698749"
+  },
+  {
+   "file": "278.jpg",
+   "title": "The Building of Westminster Bridge",
+   "artist": "Samuel Scott",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169565.jpg",
+   "sha1": "de010bf5a4ac96df7e28e68f9c3daee6f49aea98",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437643"
+  },
+  {
+   "file": "279.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1632",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145938.jpg",
+   "sha1": "66d12581ef9f566cd2150bce40684f9284daebb4",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437387"
+  },
+  {
+   "file": "280.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Hyacinthe Rigaud",
+   "date": "1693",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP275490.jpg",
+   "sha1": "859aae73e1890431cb461d5b94f5ce5a7353251a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437465"
+  },
+  {
+   "file": "281.jpg",
+   "title": "Pomegranates and Other Fruit in a Landscape",
+   "artist": "Abraham Brueghel",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT264793.jpg",
+   "sha1": "07a3be3a9879cd8ff993e75aeb971a36ed3b77bb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436752"
+  },
+  {
+   "file": "282.jpg",
+   "title": "Judith with the Head of Holofernes",
+   "artist": "Lucas Cranach the Elder",
+   "date": "ca. 1530",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280784.jpg",
+   "sha1": "16e2d0caaf9bd267e9306117092b1e8594744c8a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436038"
+  },
+  {
+   "file": "283.jpg",
+   "title": "Saint Anthony of Padua",
+   "artist": "Maso di Banco",
+   "date": "ca. 1340",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26938-001.jpg",
+   "sha1": "c2ff814f5d33deb5c30612a3056b9ee7ebd19b3f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436982"
+  },
+  {
+   "file": "284.jpg",
+   "title": "Madame Sophie de France (1734–1782)",
+   "artist": "François Hubert Drouais",
+   "date": "1762",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-31219-001.jpg",
+   "sha1": "5dbc6876af32568f8772482a5abcbc43d6e2c009",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436215"
+  },
+  {
+   "file": "285.jpg",
+   "title": "Beaulieu: The Bay of Fourmis",
+   "artist": "Eugène Boudin",
+   "date": "1892",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17451-001.jpg",
+   "sha1": "02053e1dae5fdfe7a4b0635db16f8ee9c431d375",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435750"
+  },
+  {
+   "file": "286.jpg",
+   "title": "Boatman among the Reeds",
+   "artist": "Camille Corot",
+   "date": "ca. 1865",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP332566.jpg",
+   "sha1": "ab4361c998aeb8c62978ac62a33d0619f8ca9dbc",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435966"
+  },
+  {
+   "file": "287.jpg",
+   "title": "Two Angels",
+   "artist": "North Italian Painter (Verona?)",
+   "date": "ca. 1330",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT11327.jpg",
+   "sha1": "bdfe5c7ef46d34b4f56131994c415f520c800176",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436745"
+  },
+  {
+   "file": "288.jpg",
+   "title": "Saint Cecilia",
+   "artist": "Abraham van Diepenbeeck",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22910-001.jpg",
+   "sha1": "0192e24ccfae05e2afa133e7d0b5f54b64cb3226",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436198"
+  },
+  {
+   "file": "289.jpg",
+   "title": "Landscape with a Cave",
+   "artist": "Théodore Caruelle d'Aligny",
+   "date": "",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT6102.jpg",
+   "sha1": "c85475b0585be79e5446865455d4d76d06f43546",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435857"
+  },
+  {
+   "file": "290.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Tommaso Fiorentino (Tommaso di Stefano Lunetti)",
+   "date": "1521",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20749-001.jpg",
+   "sha1": "c19ea82a99b747817feb67493eecf34ce5678d04",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437832"
+  },
+  {
+   "file": "291.jpg",
+   "title": "Christ Asleep during the Tempest",
+   "artist": "Eugène Delacroix",
+   "date": "ca. 1853",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14343-001.jpg",
+   "sha1": "8a5512676c6992bf221aed5e19fa41e620d4b4d0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/436176"
+  },
+  {
+   "file": "292.jpg",
+   "title": "Bartolomeo Bonghi (died 1584)",
+   "artist": "Giovanni Battista Moroni",
+   "date": "shortly after 1553",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25740-001.jpg",
+   "sha1": "384ff0330bbb13bcd5190d3985c1052acaaebbe2",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437164"
+  },
+  {
+   "file": "293.jpg",
+   "title": "Saint Romuald",
+   "artist": "Pseudo-Palmeruccio",
+   "date": "possibly ca. 1320–30",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT8824.jpg",
+   "sha1": "a46bbdbab3d96001a3e8b4e927e5b09e13c77e3f",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437243"
+  },
+  {
+   "file": "294.jpg",
+   "title": "Portrait of a Carthusian",
+   "artist": "Petrus Christus",
+   "date": "1446",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-44361-001.jpg",
+   "sha1": "f921326cb8efb8674d6e59a11265ec71618aebdb",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435896"
+  },
+  {
+   "file": "295.jpg",
+   "title": "Potted Pansies",
+   "artist": "Henri Fantin-Latour",
+   "date": "1883",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP318075(a).jpg",
+   "sha1": "c749623b983dda0dc81d59a68a81cbd3054630a5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/629928"
+  },
+  {
+   "file": "296.jpg",
+   "title": "Whalers",
+   "artist": "Joseph Mallord William Turner",
+   "date": "ca. 1845",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-13360-001.jpg",
+   "sha1": "7216d191ef837fd63278cdb6ee4a1cfa0f6816e5",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437854"
+  },
+  {
+   "file": "297.jpg",
+   "title": "Vaprio d'Adda",
+   "artist": "Bernardo Bellotto",
+   "date": "1744",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT4603.jpg",
+   "sha1": "fd0f276553b6873a6f611b135cf178960ba9b058",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435647"
+  },
+  {
+   "file": "298.jpg",
+   "title": "Saint Louis of Toulouse",
+   "artist": "Cosmè Tura (Cosimo di Domenico di Bonaventura)",
+   "date": "1484?",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP121336.jpg",
+   "sha1": "9a38691b0ac4b6132d51f8c8f67a71b1e7e1e41a",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437850"
+  },
+  {
+   "file": "299.jpg",
+   "title": "Portrait of a Man",
+   "artist": "Moretto da Brescia (Alessandro Bonvicino)",
+   "date": "ca. 1520–25",
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25741-001.jpg",
+   "sha1": "d950fe2c739b89c73605d86b47700cf8499e17b0",
+   "license": "CC0 (The Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437158"
+  }
+ ]
+}
