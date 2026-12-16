@@ -10,7 +10,7 @@ Rebuilds a black-and-white silhouette video by adding and subtracting ordinary p
 
 https://github.com/user-attachments/assets/b245ad02-a410-4d6f-9cda-56c3b6481795
 
-*Demo (sound off): Muybridge's galloping horse (1878) rebuilt from 300 paintings, at most 40 per frame. Made with `make_video.py`.*
+*Demo (no sound): Muybridge's galloping horse (1878) rebuilt from 300 paintings, at most 40 per frame. Made with `make_video.py`.*
 
 Each frame of the target is approximated by at most 40 pictures from a library. Every picture gets one weight per colour channel, which may be negative, so a picture can be added or subtracted; a bias is added and the sum is passed through a sigmoid to push it towards black and white. The pictures and their weights are chosen again for every frame.
 
